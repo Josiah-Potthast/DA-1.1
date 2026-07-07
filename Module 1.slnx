@@ -3,5 +3,6 @@
     <Platform Name="x64" />
     <Platform Name="x86" />
   </Configurations>
-  <Project Path="DA 1.1/DA 1.1.vcxproj" />
+  <Project Path="DA 1.1/DA 1.1.vcxproj" Id="ba18d108-51e4-4af4-a704-8b3d1749d3da" />
+  <Project Path="DA 1.2/DA 1.2.vcxproj" Id="ca1395eb-acd5-4622-8059-dd707aa31477" />
 </Solution>
